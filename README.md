@@ -113,7 +113,7 @@ so memory is returned between fits. Lower `features.workers` and `models.lgbm.nu
 The largest single fit peaked at 4.9 GB of memory, and the recorded model fits took 9.3 hours in all (from `reports/metrics.json`, `training`).
 <!-- /generated:compute -->
 
-**Deep models.** \notebooks/colab_deep.ipynb` runs MiniLM and DistilBERT on a Colab GPU; notebooks/README.md has the steps. Only MiniLM on the narrative was run.`
+**Deep models.** `notebooks/colab_deep.ipynb` runs MiniLM and DistilBERT on a Colab GPU; [notebooks/README.md](notebooks/README.md) has the steps. Only MiniLM on the narrative was run.
 
 ## Data
 
@@ -162,6 +162,9 @@ training cutoff, so the matrices fit in memory on an 8 GB laptop. Earlier compla
 used.
 
 **Deep models were only partly run.**
+<!-- generated:deep -->
+`minilm__text__W5` reached a test PR-AUC of 0.296 (0.276 to 0.315), -0.032 (-0.043 to -0.020) against LR on the same features. Not run: `minilm__both__W5`, `distilbert__text__W5`, `distilbert__both__W5`. No GPU was available to finish them; `notebooks/README.md` has the steps.
+<!-- /generated:deep -->
 
 **The in-browser scorer has no VADER.**
 <!-- generated:scorer_gap -->
